@@ -1,4 +1,4 @@
-# biography
+# Biography
 Long before starting college, I've had a keen interest in the mobility within cities, particularly the use of transit. When I was young, I had a model bus network throughout my parent’s house. Since then, I’ve finished a master's degree in urban planning focusing on my passion. During my accumulation of education and applied studies, I've learned about the diverse aspects of providing transit service. Concluding the degree, I wrote my thesis on transit information sources such as: schedules, maps, and signage. During my travels I collect transit timetables and maps as well as photograph signage for future use in my work. 
 
 # Resume 
