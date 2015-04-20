@@ -1,8 +1,8 @@
 ## Videos
 
-[Transit Advertisment](https://www.youtube.com/watch?v=yQJZUHm0Hxo)
+[Transit Advertisement](https://www.youtube.com/watch?v=2RdSKSGqsGc&list=PL57406DFC324849B7&index=1)
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/yQJZUHm0Hxo" frameborder="0" allowfullscreen></iframe>
+[Metro Safety] (https://www.youtube.com/watch?v=Ro5AgGYnXKg) 
 
 ## Audio
 
@@ -10,4 +10,7 @@
 
 ## Pictures
 
-* ![](http://dailytrojan.com/wp-content/uploads/2009/08/metro-bus-2-web.jpg)
+![](http://dailytrojan.com/wp-content/uploads/2009/08/metro-bus-2-web.jpg)
+![](http://media.metro.net/riding_metro/maps/images/15_min_map.gif)
+![](http://graphics8.nytimes.com/images/2012/10/26/automobiles/wheels-billboard1/wheels-billboard1-blog480.jpg)
+![](http://la.streetsblog.org/wp-content/uploads/sites/2/2014/11/Kinkisharyo_Pilot_Car_0171-580x358.jpg)
